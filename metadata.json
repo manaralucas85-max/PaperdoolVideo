@@ -1,0 +1,8 @@
+{
+  "name": "Remix Paper Doll · Ateliê IA de Inverno",
+  "description": "Ateliê interativo de boneca de papel com criação de roupas por IA, personalização de texturas, cortes e estilos, cenários animados e exportação em vídeo 1080×1920.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
